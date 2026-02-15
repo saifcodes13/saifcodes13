@@ -1,5 +1,25 @@
 # 💫 About Me:
-Full-stack MERN applications, portfolio websites, and real-world client projects with clean UI & scalable backend.<br>Open-source MERN projects, React UI components, and beginner-friendly startup ideas.<br> Backend architecture, performance optimization, and system design.<br>Advanced React, Redux Toolkit, Node.js best practices, and deployment (Docker, cloud).<br>React.js, JavaScript, MERN stack, REST APIs, freelancing, and building projects from scratch.<br>I turn real business problems into web apps and enjoy building things people actually use 🚀
+Hi, I'm Saif 👋<br>
+MERN Stack Developer passionate about building full-stack web applications and clean user interfaces.<br><br>
+
+💻 I work mainly with:<br>
+React.js • Node.js • Express.js • MongoDB • JavaScript • REST APIs<br><br>
+
+🚀 What I love doing:<br>
+• Building real-world projects and dashboards<br>
+• Creating secure authentication systems (JWT, cookies)<br>
+• Designing responsive and modern UI/UX<br>
+• Learning and improving every day<br><br>
+
+📌 Experience:<br>
+MERN Stack Development Intern — Built React components, Node/Express APIs, and AI-powered dashboards.<br><br>
+
+🎯 Current Focus:<br>
+• Advanced React & Backend architecture<br>
+• Performance optimization<br>
+• Preparing for developer opportunities & internships<br><br>
+
+🌱 Always open to collaborate on exciting projects!<br>
 
 
 ## 🌐 Socials:
